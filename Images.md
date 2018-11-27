@@ -1,1 +1,1 @@
-a
+The Images component allows the user to view just the images they have uploaded when they created a post first. In the .ts file for this component, the post data is retrieved from the server when the page is uploaded. From here, the image is displayed using "{{ post.image }}".
