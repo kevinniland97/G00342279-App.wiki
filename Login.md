@@ -1,1 +1,1 @@
-a
+The Login Component allows the user to login to their account. Once the user has logged in, their username will appear in the top right corner. Alongside their avatar (the user can set an avatar when they register for the first time). This is done via localstorage. Another advantage of using localstorage is that the user will stayed logged in even after the page has been reloaded and/or the app is stopped and started up again.
