@@ -15,6 +15,7 @@ and consistent fashion.
 
 The following pages/components pertain to the above specifications:
 **_Angular 6.0+ Routing_** - The app does use Angular 6.0+ Routing
+
 **_At least 4 components_** - The app uses 8 components
 **_The server to read data from the database_** - The server is able to read data from the database
 **_The server to write data to the database_** - The server can read data from the database
