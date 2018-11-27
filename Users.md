@@ -1,1 +1,1 @@
-a
+The Users page lists all registered users. It lists their username, name, and their avatar. The user is redirected here when they log in. 
