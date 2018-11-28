@@ -1,1 +1,3 @@
-s
+The Update component allows the user to update a post. When the "Edit" button is pressed on the .html page of the List component, the user is redirected to the .html page of the Update component. When this page is loaded, information pertaining to the post to be edited is automatically loaded into the appropriate fields. From here, the user is free to edit any aspect of the post. Once the "Update" button is pressed from here, the user is redirected back to the lists page. From here, you can see the post has been successfully updated.
+
+In the .ts file of this component, data relating to the post to be edited is retrieved from the database. Below the ngOnInit function, there is a function called "onEditPost". If the form is valid, the post is updated and the user is redirected back to the list page. If the form is not valid i.e not all fields contain a value, the user is given an error message and is asked to fill in the missing fields.
