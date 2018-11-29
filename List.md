@@ -1,1 +1,5 @@
 The List component allows the user to view any and all posts they have created. The user also has the ability to update and/or delete any post they have created. Like the Images component, the component gets the post data when the page first loads. Inside the .ts file, there is an "onDelete" function which, when called, allows the user to delete a post. In the form, there is an "Edit" button. When this is pressed, it directs the user to the Update page. When the user arrives at this page, information pertaining to the post they want edited will automatically be loaded in to the appropriate input fields. 
+
+![](https://github.com/kevinniland97/G00342279-App/blob/master/src/github_images/Capture5.PNG)
+
+![](https://github.com/kevinniland97/G00342279-App/blob/master/src/github_images/Capture6.PNG)
