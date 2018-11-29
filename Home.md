@@ -1,7 +1,7 @@
 Welcome to the G00342279-App wiki! For my project, I went through several ideas before settling on the idea of creating an app that lets users upload an artist's name, song title and an image of the artist. There are several components used throughout the app: [components]. As per the project spec, the app meets the minimum requirements listed below:
 
-• The Application must run and be developed using the MEAN technology stack:
-• The App should use:
+* The Application must run and be developed using the MEAN technology stack:
+* The App should use:
 1. Angular 6.0+ Routing.
 2. at least 4 Components.
 3. the server to read data from the database.
