@@ -1,1 +1,3 @@
-The Images component allows the user to view just the images they have uploaded when they created a post first. In the .ts file for this component, the post data is retrieved from the server when the page is uploaded. From here, the image is displayed using "{{ post.image }}".
+The Images component allows the user to view just the images they have uploaded when they created a post first. In the .ts file for this component, the post data is retrieved from the server when the page is uploaded. From here, the image is displayed using "{{ post.image }}". If there are no images in the database, then text will be displayed notifying the user of this.
+
+![](https://github.com/kevinniland97/G00342279-App/blob/master/src/github_images/Capture14.PNG)
