@@ -5,3 +5,5 @@ The 'onDeleteUser' function is located in the .ts file. Here, the user is delete
 ![](https://github.com/kevinniland97/G00342279-App/blob/master/src/github_images/Capture9.PNG)
 
 As you can see from the below image, the user 'kevin_niland' has been deleted. 
+
+![](https://github.com/kevinniland97/G00342279-App/blob/master/src/github_images/Capture13.PNG)
