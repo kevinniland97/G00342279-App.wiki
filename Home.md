@@ -1,4 +1,6 @@
-Welcome to the G00342279-App wiki! For my project, I went through several ideas before settling on the idea of creating an app that lets users upload an artist's name, song title and an image of the artist. There are several components used throughout the app: [components]. As per the project spec, the app meets the minimum requirements listed below:
+Please "[Setting up the project](https://github.com/kevinniland97/G00342279-App/wiki/Setting-up-the-project)" to find out how to set up and run the project correctly.
+
+Welcome to the G00342279-App wiki! For my project, I went through several ideas before settling on the idea of creating an app that lets users upload an artist's name, song title and an image of the artist. There are several components, services, and models used throughout the app: create, images, list, login, models, register, services, update, and users. As per the project spec, the app meets the minimum requirements listed below:
 
 * The Application must run and be developed using the MEAN technology stack:
 * The App should use:
